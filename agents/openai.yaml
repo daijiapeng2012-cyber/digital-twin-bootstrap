@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字分身启动器"
+  short_description: "从目标访谈到本地数据库与个人 Agent 的完整启动工作流"
+  default_prompt: "Use $digital-twin-bootstrap to help me define, build, and verify my personal digital twin with a local database."
