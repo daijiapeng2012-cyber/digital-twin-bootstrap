@@ -14,6 +14,18 @@ A local-first Codex Skill for defining, building, and verifying a personal digit
 
 The Skill does not include personal data, credentials, model keys, or a prebuilt personality profile.
 
+## Workflow
+
+![Digital Twin Bootstrap workflow](assets/workflow.svg)
+
+The seven stages move from a confirmed, bounded goal to a verified Agent and an outcome-driven learning loop. Local initialization alone is not treated as a completed or autonomous digital twin.
+
+## Local data structure
+
+![Digital Twin local data structure](assets/data-structure.svg)
+
+The database keeps raw evidence separate from derived claims, links every personal claim back to evidence, and records decisions, feedback, outcomes, Agent runs, evaluations, and external integration state.
+
 ## Install
 
 Copy this repository into your Codex skills directory:
@@ -49,7 +61,7 @@ Python 3 and its standard-library SQLite module are the only runtime requirement
 - Advice, drafting, execution, and publishing treated as separate permissions
 - Canonical data remains local and portable
 
-See [SKILL.md](SKILL.md) for the workflow and [references/data-contract.md](references/data-contract.md) for the schema contract.
+See [SKILL.md](SKILL.md) for the operating workflow and [references/data-contract.md](references/data-contract.md) for the schema contract.
 
 ## Validation
 

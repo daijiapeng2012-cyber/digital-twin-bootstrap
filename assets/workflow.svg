@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="660" viewBox="0 0 1600 660" role="img" aria-labelledby="title desc">
+  <title id="title">Digital Twin Bootstrap workflow</title>
+  <desc id="desc">Seven-stage workflow from goal confirmation to verified continuous learning.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#071321"/><stop offset="1" stop-color="#102237"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#17304a"/><stop offset="1" stop-color="#10243a"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-opacity=".28"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#62d2bc"/></marker>
+    <style>
+      .title{font:700 34px Inter,system-ui,sans-serif;fill:#f7fbff}.sub{font:400 16px Inter,system-ui,sans-serif;fill:#9db0c9}
+      .card{fill:url(#card);stroke:#315574;stroke-width:1.5;rx:20;filter:url(#shadow)}.gate{stroke:#62d2bc}.num{font:700 14px Inter,system-ui,sans-serif;fill:#071321}.circle{fill:#62d2bc}
+      .h{font:700 18px Inter,system-ui,sans-serif;fill:#f7fbff}.p{font:400 13px Inter,system-ui,sans-serif;fill:#b9cbe0}.small{font:600 12px Inter,system-ui,sans-serif;fill:#62d2bc;letter-spacing:1px}
+      .line{stroke:#62d2bc;stroke-width:2.5;fill:none;marker-end:url(#arrow)}.loop{stroke:#8e7cdf;stroke-width:2;stroke-dasharray:7 7;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1600" height="660" fill="url(#bg)"/>
+  <text x="65" y="65" class="title">Digital Twin Bootstrap workflow</text>
+  <text x="65" y="96" class="sub">A verified personal Agent starts with a narrow goal—not with bulk data ingestion.</text>
+
+  <path class="line" d="M255 248H285"/><path class="line" d="M475 248H505"/><path class="line" d="M695 248H725"/><path class="line" d="M915 248H945"/><path class="line" d="M1135 248H1165"/><path class="line" d="M1355 248H1385"/>
+  <path class="loop" d="M1480 350V505H830V392"/>
+
+  <g transform="translate(65 150)"><rect class="card gate" width="190" height="196"/><circle class="circle" cx="31" cy="31" r="17"/><text x="27" y="36" class="num">1</text><text x="25" y="78" class="small">CONFIRM</text><text x="25" y="111" class="h">Twin goal</text><text x="25" y="140" class="p">30-day outcome</text><text x="25" y="162" class="p">authority boundary</text></g>
+  <g transform="translate(285 150)"><rect class="card" width="190" height="196"/><circle class="circle" cx="31" cy="31" r="17"/><text x="27" y="36" class="num">2</text><text x="25" y="78" class="small">ASSESS</text><text x="25" y="111" class="h">Readiness</text><text x="25" y="140" class="p">minimum stack</text><text x="25" y="162" class="p">privacy + plugins</text></g>
+  <g transform="translate(505 150)"><rect class="card" width="190" height="196"/><circle class="circle" cx="31" cy="31" r="17"/><text x="27" y="36" class="num">3</text><text x="25" y="78" class="small">INITIALIZE</text><text x="25" y="111" class="h">Workspace</text><text x="25" y="140" class="p">SQLite + config</text><text x="25" y="162" class="p">intake templates</text></g>
+  <g transform="translate(725 150)"><rect class="card" width="190" height="196"/><circle class="circle" cx="31" cy="31" r="17"/><text x="27" y="36" class="num">4</text><text x="25" y="78" class="small">GROUND</text><text x="25" y="111" class="h">Evidence</text><text x="25" y="140" class="p">consent + sources</text><text x="25" y="162" class="p">claims + confidence</text></g>
+  <g transform="translate(945 150)"><rect class="card" width="190" height="196"/><circle class="circle" cx="31" cy="31" r="17"/><text x="27" y="36" class="num">5</text><text x="25" y="78" class="small">DEFINE</text><text x="25" y="111" class="h">Agent contract</text><text x="25" y="140" class="p">inputs + outputs</text><text x="25" y="162" class="p">citations + limits</text></g>
+  <g transform="translate(1165 150)"><rect class="card gate" width="190" height="196"/><circle class="circle" cx="31" cy="31" r="17"/><text x="27" y="36" class="num">6</text><text x="25" y="78" class="small">VERIFY</text><text x="25" y="111" class="h">Golden tasks</text><text x="25" y="140" class="p">recall + decision</text><text x="25" y="162" class="p">boundary test</text></g>
+  <g transform="translate(1385 150)"><rect class="card" width="150" height="196"/><circle class="circle" cx="31" cy="31" r="17"/><text x="27" y="36" class="num">7</text><text x="25" y="78" class="small">EVOLVE</text><text x="25" y="111" class="h">Learn</text><text x="25" y="140" class="p">feedback</text><text x="25" y="162" class="p">outcomes</text></g>
+
+  <g transform="translate(410 470)"><rect x="0" y="0" width="780" height="112" rx="22" fill="#151d35" stroke="#6858ae"/><text x="35" y="38" class="small" style="fill:#aa9df0">CONTINUOUS CALIBRATION LOOP</text><text x="35" y="75" class="h">evidence → claim → recommendation → feedback → actual outcome → claim update</text></g>
+  <text x="65" y="625" class="sub">Acceptance gates: confirmed goal · valid local database · evidence-linked claims · Agent contract · three recorded tests · backup path</text>
+</svg>

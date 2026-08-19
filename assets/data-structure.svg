@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-labelledby="title desc">
+  <title id="title">Digital Twin local data structure</title>
+  <desc id="desc">Entity relationship overview showing sources, evidence, claims, personal state, agent activity, and integrations.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#09111f"/><stop offset="1" stop-color="#101c31"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="8" stdDeviation="12" flood-opacity=".25"/></filter>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#7697bf"/></marker>
+    <style>
+      .title{font:700 34px Inter,system-ui,sans-serif;fill:#f7fbff}.sub{font:400 16px Inter,system-ui,sans-serif;fill:#9db0c9}
+      .box{fill:#13243b;stroke:#315070;stroke-width:1.5;rx:16;filter:url(#shadow)}.core{fill:#17334a;stroke:#51c8b1}.state{fill:#292343;stroke:#a590e8}.ops{fill:#3a2725;stroke:#e8996f}
+      .h{font:700 18px Inter,system-ui,sans-serif;fill:#f7fbff}.f{font:400 13px ui-monospace,SFMono-Regular,monospace;fill:#bdd0e5}.tag{font:700 11px Inter,system-ui,sans-serif;letter-spacing:1.4px;fill:#79e0cc}
+      .line{fill:none;stroke:#7697bf;stroke-width:2;marker-end:url(#arrow)}.dash{fill:none;stroke:#7697bf;stroke-width:1.5;stroke-dasharray:7 7;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1400" height="900" fill="url(#bg)"/>
+  <text x="70" y="68" class="title">Local-first data structure</text>
+  <text x="70" y="98" class="sub">Evidence remains separate from interpretation; every personal claim stays traceable.</text>
+
+  <path class="line" d="M315 262H375"/><path class="line" d="M625 262H685"/>
+  <path class="line" d="M935 262H997V413H1040"/><path class="line" d="M810 348V405"/>
+  <path class="dash" d="M500 348V430H465V496"/><path class="dash" d="M810 348V430H935V496"/>
+  <path class="line" d="M590 630H650"/><path class="line" d="M1060 630H1110"/>
+  <path class="dash" d="M1185 496V405H1210V348"/>
+
+  <g transform="translate(65 175)"><rect class="box core" width="250" height="174"/><text x="22" y="31" class="tag">ORIGIN</text><text x="22" y="61" class="h">sources</text><text x="22" y="91" class="f">id · kind · locator</text><text x="22" y="115" class="f">consent_scope</text><text x="22" y="139" class="f">sensitivity · hash</text></g>
+  <g transform="translate(375 175)"><rect class="box core" width="250" height="174"/><text x="22" y="31" class="tag">RAW TRUTH</text><text x="22" y="61" class="h">evidence</text><text x="22" y="91" class="f">source_id · content</text><text x="22" y="115" class="f">authorship</text><text x="22" y="139" class="f">verification_state</text></g>
+  <g transform="translate(685 175)"><rect class="box core" width="250" height="174"/><text x="22" y="31" class="tag">INTERPRETATION</text><text x="22" y="61" class="h">claims</text><text x="22" y="91" class="f">category · key · value</text><text x="22" y="115" class="f">confidence</text><text x="22" y="139" class="f">valid_from · valid_to</text></g>
+  <g transform="translate(1040 175)"><rect class="box core" width="290" height="174"/><text x="22" y="31" class="tag">TRACEABILITY</text><text x="22" y="61" class="h">claim_evidence</text><text x="22" y="91" class="f">claim_id · evidence_id</text><text x="22" y="115" class="f">supports · contradicts</text><text x="22" y="139" class="f">contextualizes</text></g>
+
+  <g transform="translate(65 496)"><rect class="box state" width="245" height="150"/><text x="22" y="32" class="tag">PERSONAL STATE</text><text x="22" y="64" class="h">goals</text><text x="22" y="94" class="f">outcome · acceptance</text><text x="22" y="118" class="f">scope · status</text></g>
+  <g transform="translate(345 496)"><rect class="box state" width="245" height="150"/><text x="22" y="32" class="tag">PERSONAL STATE</text><text x="22" y="64" class="h">preferences</text><text x="22" y="94" class="f">context · stance</text><text x="22" y="118" class="f">confidence · evidence</text></g>
+  <g transform="translate(650 496)"><rect class="box state" width="245" height="150"/><text x="22" y="32" class="tag">CHOICE</text><text x="22" y="64" class="h">decisions</text><text x="22" y="94" class="f">alternatives · choice</text><text x="22" y="118" class="f">reasons · authority</text></g>
+  <g transform="translate(930 496)"><rect class="box state" width="245" height="150"/><text x="22" y="32" class="tag">LEARNING</text><text x="22" y="64" class="h">feedback + outcomes</text><text x="22" y="94" class="f">signal · actual_result</text><text x="22" y="118" class="f">lesson · verified_at</text></g>
+
+  <g transform="translate(130 724)"><rect class="box ops" width="300" height="120"/><text x="22" y="32" class="tag">AUDIT</text><text x="22" y="64" class="h">agent_runs</text><text x="22" y="92" class="f">input · output · evidence_refs</text></g>
+  <g transform="translate(550 724)"><rect class="box ops" width="300" height="120"/><text x="22" y="32" class="tag">QUALITY</text><text x="22" y="64" class="h">evaluations</text><text x="22" y="92" class="f">recall · decision · boundary</text></g>
+  <g transform="translate(970 724)"><rect class="box ops" width="300" height="120"/><text x="22" y="32" class="tag">EXTENSIONS</text><text x="22" y="64" class="h">integrations</text><text x="22" y="92" class="f">access · cost · readback</text></g>
+  <text x="70" y="878" class="sub">SQLite is canonical · JSON/JSONL is portable · change_log preserves material updates</text>
+</svg>
