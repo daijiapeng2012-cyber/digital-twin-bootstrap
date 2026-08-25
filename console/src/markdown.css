@@ -1,0 +1,6 @@
+.message-body{font-size:13px;line-height:1.7;color:#c9d4d0}
+.message-body p{margin:8px 0 0}
+.message-body ul,.message-body ol{margin:8px 0 0;padding-left:20px}
+.message-body code{font:11px ui-monospace,SFMono-Regular,monospace;color:#78e7bf;background:rgba(81,227,174,.07);padding:2px 4px}
+.message-body strong{color:#edf5f2;font-weight:650}
+.message-body a{color:var(--accent)}

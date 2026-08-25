@@ -11,6 +11,7 @@ A local-first Codex Skill for defining, building, and verifying a personal digit
 - Agent run logs and golden-task evaluations
 - Optional integration readiness checks
 - Idempotent local SQLite workspace initialization
+- Optional local web console with voice I/O, task dashboard, governed workflows, Harness readback, and one-time P2 sandbox approvals
 
 The Skill does not include personal data, credentials, model keys, or a prebuilt personality profile.
 
@@ -51,6 +52,20 @@ python3 scripts/twin_db.py status --workspace /path/to/my-twin
 ```
 
 Python 3 and its standard-library SQLite module are the only runtime requirements.
+
+## Optional local console
+
+The sanitized `console/` template contains the current workbench and runtime features without any personal database, task state, logs, credentials, or machine-specific paths.
+
+```bash
+cd console
+npm install
+npm test
+npm run build
+TWIN_VAULT=/path/to/your/local-vault npm start
+```
+
+The console binds to `127.0.0.1`, scans for a free port starting at `43127`, and keeps generated state under ignored `console/data/`. Model, Harness, and Feishu integrations are optional and configured only through local environment variables. See [console/README.md](console/README.md).
 
 ## Privacy model
 

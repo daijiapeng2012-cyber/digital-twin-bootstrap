@@ -1,0 +1,11 @@
+.holdout-panel{display:flex;justify-content:space-between;align-items:flex-start;padding:22px 0;border-bottom:1px solid var(--line)}
+.holdout-panel>div>span{font:8px ui-monospace,SFMono-Regular,monospace;letter-spacing:.14em;color:var(--accent)}
+.holdout-panel h3{font-size:18px;margin:7px 0}
+.holdout-panel p{font-size:10px;color:#73807b;margin:0}
+.holdout-panel>strong{font:10px ui-monospace,SFMono-Regular,monospace;color:#d7a960}
+.holdout-questions{display:grid;grid-template-columns:repeat(5,1fr);border-bottom:1px solid var(--line)}
+.holdout-questions>div{padding:16px;border-right:1px solid var(--line)}
+.holdout-questions b{font:10px ui-monospace,SFMono-Regular,monospace;color:var(--accent)}
+.holdout-questions span{display:block;font-size:10px;margin:9px 0;color:#c2ceca}
+.holdout-questions p{font-size:9px;line-height:1.55;color:#687570}
+@media(max-width:900px){.holdout-questions{grid-template-columns:1fr}.holdout-questions>div{border-bottom:1px solid var(--line)}}

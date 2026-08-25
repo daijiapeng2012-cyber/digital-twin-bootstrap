@@ -1,4 +1,11 @@
 __pycache__/
+node_modules/
+dist/
+data/
+*.log
+*.jsonl
+runtime-sandbox/
+*-state.json
 *.py[cod]
 .DS_Store
 .env
